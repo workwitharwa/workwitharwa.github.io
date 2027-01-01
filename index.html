@@ -189,6 +189,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
  .bar .btn{display:none}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* smooth swiping */
+.gallery .track{touch-action:pan-x pan-y;overscroll-behavior-x:contain;transition:none}
+.gallery figure{scroll-snap-stop:always}
+.gallery .track.settle{transition:height .25s ease}
 </style>
 </head>
 <body>
@@ -197,7 +202,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
  <div class="wrap bar">
   <a class="brand" href="#top"><span data-l="en">Arwa Abboud</span><span data-l="ar">أروى عبّود</span></a>
   <button class="lang" id="lang" type="button" aria-label="Switch language"><span data-l="en" lang="ar">العربية</span><span data-l="ar" lang="en">English</span></button>
-  <a class="btn main apply" href="#apply"><span data-l="en">Apply for coaching</span><span data-l="ar">قدّمي طلب التدريب</span></a>
+  <a class="btn main" href="https://calendly.com/arwaynad/15min" target="_blank" rel="noopener"><span data-l="en">Book a call</span><span data-l="ar">احجزي مكالمة</span></a>
  </div>
 </header>
 
@@ -241,8 +246,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
     <span data-l="ar">كل ذلك بحصص من 30 إلى 45 دقيقة تناسب جدولك المزدحم، وبخصوصية تامة.</span>
    </p>
    <div class="ctas">
-    <a class="btn main apply" href="#apply"><span data-l="en">Apply for coaching</span><span data-l="ar">قدّمي طلب التدريب</span></a>
-    <a class="btn line" href="https://calendly.com/arwaynad/15min" target="_blank" rel="noopener"><span data-l="en">Book a 15-minute call</span><span data-l="ar">احجزي مكالمة لمدة 15 دقيقة</span></a>
+    <a class="btn main" href="https://calendly.com/arwaynad/15min" target="_blank" rel="noopener"><span data-l="en">Book a 15-minute call</span><span data-l="ar">احجزي مكالمة لمدة 15 دقيقة</span></a>
+    <a class="btn line apply" href="#apply"><span data-l="en">Apply for coaching</span><span data-l="ar">قدّمي طلب التدريب</span></a>
    <a class="btn line" href="#how"><span data-l="en">How it works</span><span data-l="ar">كيف يعمل التدريب</span></a>
    </div>
    <ul class="creds">
@@ -285,8 +290,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
 </section>
 
 <div class="band"><div class="wrap">
- <div class="gallery wide" aria-roledescription="carousel" aria-label="Photos of Arwa training and racing"><div class="track" tabindex="0"><figure class="fit" style="--bg:url(photos/hyroxarms.jpg)"><img src="photos/hyroxarms.jpg" alt="Arwa celebrating on the Hyrox Abu Dhabi course" loading="lazy"><figcaption><span data-l="en">HYROX Abu Dhabi</span><span data-l="ar">HYROX أبوظبي</span></figcaption></figure><figure class="fit" style="--bg:url(photos/hyroxtime2.jpg)"><img src="photos/hyroxtime2.jpg" alt="Arwa holding up her Hyrox finish time" loading="lazy"><figcaption><span data-l="en">HYROX finish</span><span data-l="ar">إنهاء HYROX</span></figcaption></figure><figure class="fit" style="--bg:url(photos/hyroxteam2.jpg)"><img src="photos/hyroxteam2.jpg" alt="Arwa with her team after a Hyrox relay" loading="lazy"><figcaption><span data-l="en">HYROX with my team</span><span data-l="ar">HYROX مع فريقي</span></figcaption></figure></div><div class="dots"></div><span class="hint" aria-hidden="true"><span data-l="en">Swipe</span><span data-l="ar">اسحبي</span></span></div>
- <a class="btn main apply" href="#apply"><span data-l="en">Apply for coaching</span><span data-l="ar">قدّمي طلب التدريب</span></a>
+ <div class="gallery wide" aria-roledescription="carousel" aria-label="Photos of Arwa at HYROX"><div class="track" tabindex="0"><figure class="fit" style="--bg:url(photos/hyroxarms.jpg)"><img src="photos/hyroxarms.jpg" alt="Arwa celebrating on the Hyrox Abu Dhabi course" loading="lazy"><figcaption><span data-l="en">HYROX Abu Dhabi</span><span data-l="ar">HYROX أبوظبي</span></figcaption></figure><figure class="fit" style="--bg:url(photos/hyroxtime2.jpg)"><img src="photos/hyroxtime2.jpg" alt="Arwa holding up her Hyrox finish time" loading="lazy"><figcaption><span data-l="en">HYROX finish</span><span data-l="ar">إنهاء HYROX</span></figcaption></figure><figure class="fit" style="--bg:url(photos/hyroxteam2.jpg)"><img src="photos/hyroxteam2.jpg" alt="Arwa with her team after a Hyrox relay" loading="lazy"><figcaption><span data-l="en">HYROX with my team</span><span data-l="ar">HYROX مع فريقي</span></figcaption></figure></div><div class="dots"></div><span class="hint" aria-hidden="true"><span data-l="en">Swipe</span><span data-l="ar">اسحبي</span></span></div>
+ <a class="btn main" href="https://calendly.com/arwaynad/15min" target="_blank" rel="noopener"><span data-l="en">Book a 15-minute call</span><span data-l="ar">احجزي مكالمة لمدة 15 دقيقة</span></a>
 </div></div>
 
 <section class="faith">
@@ -306,10 +311,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
  </div>
 </section>
 
-<div class="band"><div class="wrap">
- <div class="gallery wide" aria-roledescription="carousel" aria-label="Photos of Arwa training and racing"><div class="track" tabindex="0"><figure class="fit" style="--bg:url(photos/finish.jpg)"><img src="photos/finish.jpg" alt="Arwa at a 5K finish line holding her medal" loading="lazy"><figcaption><span data-l="en">5K finish</span><span data-l="ar">إنهاء سباق 5 كم</span></figcaption></figure></div><div class="dots"></div><span class="hint" aria-hidden="true"><span data-l="en">Swipe</span><span data-l="ar">اسحبي</span></span></div>
- <a class="btn main apply" href="#apply"><span data-l="en">Apply for coaching</span><span data-l="ar">قدّمي طلب التدريب</span></a>
-</div></div>
 
 <section class="who">
  <div class="wrap">
@@ -335,9 +336,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
  </div>
 </section>
 
+
 <div class="band"><div class="wrap">
- <div class="gallery wide" aria-roledescription="carousel" aria-label="Photos of Arwa training and racing"><div class="track" tabindex="0"><figure class="fit" style="--bg:url(photos/medal.jpg)"><img src="photos/medal.jpg" alt="Arwa holding up her race medal" loading="lazy"><figcaption><span data-l="en">Race medal</span><span data-l="ar">ميدالية السباق</span></figcaption></figure><figure class="fit" style="--bg:url(photos/sunset.jpg)"><img src="photos/sunset.jpg" alt="Arwa on a sunset run by the water" loading="lazy"><figcaption><span data-l="en">Sunset run</span><span data-l="ar">جري عند الغروب</span></figcaption></figure></div><div class="dots"></div><span class="hint" aria-hidden="true"><span data-l="en">Swipe</span><span data-l="ar">اسحبي</span></span></div>
- <a class="btn main apply" href="#apply"><span data-l="en">Apply for coaching</span><span data-l="ar">قدّمي طلب التدريب</span></a>
+ <div class="gallery wide" aria-roledescription="carousel" aria-label="Photos of Arwa at her races"><div class="track" tabindex="0"><figure class="fit" style="--bg:url(photos/finish.jpg)"><img src="photos/finish.jpg" alt="Arwa at a 5K finish line holding her medal" loading="lazy"><figcaption><span data-l="en">5K finish</span><span data-l="ar">إنهاء سباق 5 كم</span></figcaption></figure><figure class="fit" style="--bg:url(photos/medal.jpg)"><img src="photos/medal.jpg" alt="Arwa holding up her race medal" loading="lazy"><figcaption><span data-l="en">Race medal</span><span data-l="ar">ميدالية السباق</span></figcaption></figure><figure class="fit" style="--bg:url(photos/sunset.jpg)"><img src="photos/sunset.jpg" alt="Arwa on a sunset run by the water" loading="lazy"><figcaption><span data-l="en">Sunset run</span><span data-l="ar">جري عند الغروب</span></figcaption></figure></div><div class="dots"></div><span class="hint" aria-hidden="true"><span data-l="en">Swipe</span><span data-l="ar">اسحبي</span></span></div>
 </div></div>
 
 <section class="who" id="get">
@@ -388,7 +389,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
   <h2><span data-l="en">Your week is full. Your plan should fit it.</span><span data-l="ar">أسبوعك ممتلئ، وخطتك يجب أن تناسبه.</span></h2>
   <p style="font-weight:700"><span data-l="en">Limited coaching spots available.</span><span data-l="ar">أماكن التدريب المتاحة محدودة.</span></p>
   <p><span data-l="en">The form takes a few minutes. I'll get in touch to talk about what could work for you.</span><span data-l="ar">تأخذ الاستمارة دقائق قليلة، وسأتواصل معك لنتحدث عمّا يمكن أن يناسبك.</span></p>
-  <div class="ctas" style="justify-content:center"><a class="btn main apply" id="applyMain" href="#apply"><span data-l="en">Apply for coaching</span><span data-l="ar">قدّمي طلب التدريب</span></a><a class="btn line" style="border-color:var(--deep);color:var(--deep)" href="https://calendly.com/arwaynad/15min" target="_blank" rel="noopener"><span data-l="en">Book a 15-minute call</span><span data-l="ar">احجزي مكالمة لمدة 15 دقيقة</span></a></div>
+  <div class="ctas" style="justify-content:center"><a class="btn main" href="https://calendly.com/arwaynad/15min" target="_blank" rel="noopener"><span data-l="en">Book a 15-minute call</span><span data-l="ar">احجزي مكالمة لمدة 15 دقيقة</span></a><a class="btn line apply" id="applyMain" style="border-color:var(--deep);color:var(--deep)" href="#apply"><span data-l="en">Apply for coaching</span><span data-l="ar">قدّمي طلب التدريب</span></a></div>
   <p class="applynote" style="margin-top:16px;font-size:14px"><span class="tag"><span data-l="en">Placeholder: the application form link goes here once it's live</span><span data-l="ar">مكان مؤقت: رابط استمارة التقديم يُضاف هنا عند نشرها</span></span></p>
  </div>
 </section>
@@ -424,10 +425,13 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
   slides.forEach((s, i) => { const b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Photo ' + (i + 1)); b.onclick = () => go(i); dots.append(b) });
   if (slides.length < 2) { dots.remove(); hint && hint.remove(); return }
   const size = i => { const h = slides[i].offsetHeight; if (h > 0) track.style.height = h + 'px' };
-  const mark = () => { const i = Math.round(Math.abs(track.scrollLeft) / track.clientWidth); [...dots.children].forEach((d, j) => d.setAttribute('aria-current', j === i)); size(Math.min(i, slides.length - 1)); if (track.scrollLeft !== 0 && hint) hint.remove() };
-  track.addEventListener('scroll', mark, {passive: true}); mark();
-  slides.forEach(s => { const im = s.querySelector('img'); im && im.addEventListener('load', mark) });
-  addEventListener('resize', mark);
+  const cur = () => Math.min(Math.round(Math.abs(track.scrollLeft) / track.clientWidth), slides.length - 1);
+  let t;
+  const settle = () => { track.classList.add('settle'); size(cur()); };
+  const mark = () => { const i = cur(); [...dots.children].forEach((d, j) => d.setAttribute('aria-current', j === i)); if (track.scrollLeft !== 0 && hint) hint.remove(); clearTimeout(t); t = setTimeout(settle, 140) };
+  track.addEventListener('scroll', mark, {passive: true}); mark(); size(cur());
+  slides.forEach(s => { const im = s.querySelector('img'); im && im.addEventListener('load', () => size(cur())) });
+  addEventListener('resize', () => size(cur()));
  });
  if (APPLY_URL) {
   document.querySelectorAll('a.apply').forEach(a => { a.href = APPLY_URL; a.target = '_blank'; a.rel = 'noopener' });
